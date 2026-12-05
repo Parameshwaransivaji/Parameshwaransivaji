@@ -1,131 +1,125 @@
-<!-- ================= HEADER BANNER ================= -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24&section=header&text=Parameshwaran%20Shivaji&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Information%20Technology%20Student%20%7C%20Web%20Developer%20%7C%20Growth%20Enthusiast&descSize=18&descAlignY=60&descColor=ffffff" width="100%" alt="Header banner" />
+<img src="./assets/banner.svg" width="100%" alt="Parameshwaran Sivaji" />
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Building+clean+and+useful+web+experiences;B.Tech+IT+%7C+2023+%E2%80%93+2027;Turning+ideas+into+code+and+code+into+impact;Always+learning%2C+always+shipping" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&height=50&lines=Hello+World!+%F0%9F%91%8B+I'm+Parameshwaran;Crafting+clean+web+experiences;Turning+code+into+growth+%F0%9F%9A%80;Open+to+internships+%26+opportunities" alt="Typing animation" />
 </a>
+<br/>
+<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-8B5CF6?style=flat-square&labelColor=0D1117&logo=googlescholar&logoColor=white" alt="Degree" />
+<img src="https://img.shields.io/badge/MVIT-2023%20--%202027-22D3EE?style=flat-square&labelColor=0D1117&logo=academia&logoColor=white" alt="College" />
+<img src="https://img.shields.io/badge/YOUR_LOCATION-F472B6?style=flat-square&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Open%20to-Work-22C55E?style=flat-square&labelColor=0D1117&logo=handshake&logoColor=white" alt="Open to work" />
+<br/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Views&color=8B5CF6&style=flat-square&labelColor=0D1117" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&labelColor=0D1117&color=22D3EE&logo=github&logoColor=white" alt="Followers" />
+<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/YOUR_BEST_REPO?style=flat-square&labelColor=0D1117&color=F472B6&logo=github&logoColor=white" alt="Stars" />
 <br/><br/>
-<!-- ================= PROFILE BADGES ================= -->
-<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Degree" />
-<img src="https://img.shields.io/badge/Manakula%20Vinayagar%20Institute%20of%20Technology-EC4899?style=for-the-badge&logo=academia&logoColor=white" alt="College" />
-<img src="https://img.shields.io/badge/Location-YOUR_LOCATION-F97316?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-<br/>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-YOUR_GITHUB_USERNAME-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<br/>
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=A855F7&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=FOLLOWERS&style=for-the-badge&logo=github&color=EC4899&logoColor=white" alt="Followers" />
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories&sort=stargazers">
-  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/YOUR_BEST_REPO?label=STARS&style=for-the-badge&logo=github&color=F97316&logoColor=white" alt="Stars" />
-</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </div>
 <br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-<!-- ================= ABOUT ME ================= -->
-👨‍💻 About Me
-<img align="right" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="120" alt="GitHub logo" />
-Hi, I'm Parameshwaran 👋, a final-year B.Tech Information Technology student at Manakula Vinayagar Institute of Technology (2023 – 2027).
-💻 I enjoy building responsive web apps and exploring how technology drives digital growth
-🧠 Technical interests: Web Development · Databases · Networking · Software Testing · Data-Driven Marketing
-🎯 Career goal: to grow into a role where I combine tech skills with digital marketing and growth, shipping products people actually use
-🌱 Currently sharpening my problem-solving, clean-code habits and content writing
-🤝 Open to internships, entry-level roles and collaborations
-<br/>
-<!-- ================= TECH SKILLS ================= -->
-🛠️ Technical Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="divider" />
+✦  About Me
+<table>
+<tr>
+<td width="58%" valign="top">
+```ts
+const parameshwaran = {
+  role: "B.Tech IT Student",
+  college: "Manakula Vinayagar Institute of Technology",
+  batch: "2023 - 2027",
+  interests: ["Full Stack Development", "Databases", "Networking Engneering", "Digital Growth", "Artificial Intelligence"],
+  currentlyLearning: ["React", "Content Writing", "Data Structures"],
+  goal: "Blend tech + marketing to build products people love",
+  tech stacks : "Java", "React.js" , "node.js" , "Mongo DB" , "Firebase" , "Networking" 
+  openTo: ["Internships", "Entry-level roles", "Collaborations"],
+  funFact: "I debug code and campaigns with the same curiosity",
+};
+```
+</td>
+<td width="42%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="90" alt="GitHub" />
+<br/><br/>
+💡 What I'm about
+Curious mind, and a growth mindset. I like building things that look good and perform well.Driven by continuous learning, I like taking rough concepts from scratch, testing ideas through build-and-break cycles, and shipping clean, reliable code. Whether working solo or in a team, I focus on clear structure, practical execution, and improving something new with every project I take on.
+</td>
+</tr>
+</table>
+✦  Tech Stack
 <div align="center">
-Languages
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css&theme=dark" alt="Languages" />
-Frameworks & Libraries
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind&theme=dark" alt="Frameworks" />
-Databases
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark" alt="Databases" />
-Tools & Platforms
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux,wordpress&theme=dark" alt="Tools" />
 </div>
-<br/>
-<!-- ================= GITHUB STATS ================= -->
-📊 GitHub Statistics
+✦  GitHub Analytics
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=F472B6&text_color=C9D1D9&count_private=true&border_radius=16" alt="Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&border_radius=16" alt="Top languages" />
 <br/>
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=F97316&currStreakLabel=EC4899" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=F472B6&currStreakLabel=22D3EE&border_radius=16" alt="Streak" />
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=A855F7&point=EC4899&area=true&area_color=A855F7&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=F472B6&area=true&area_color=8B5CF6&hide_border=true" width="100%" alt="Activity graph" />
 </div>
-<br/>
-<!-- ================= FEATURED PROJECTS ================= -->
-🚀 Featured Projects
+✦  Contribution Snake
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
+</picture>
+</div>
+✦  Featured Projects
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📌 Project One</h3>
-      <p>A short description of what this project does and the problem it solves.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      </p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_ONE_REPO"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github" alt="Repo" /></a>
-      <a href="https://YOUR_LIVE_DEMO_LINK"><img src="https://img.shields.io/badge/Live%20Demo-A855F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📌 Project Two</h3>
-      <p>A short description of what this project does and the problem it solves.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      </p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_TWO_REPO"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github" alt="Repo" /></a>
-      <a href="https://YOUR_LIVE_DEMO_LINK"><img src="https://img.shields.io/badge/Live%20Demo-EC4899?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📌 Project Three</h3>
-      <p>A short description of what this project does and the problem it solves.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      </p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_THREE_REPO"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github" alt="Repo" /></a>
-      <a href="https://YOUR_LIVE_DEMO_LINK"><img src="https://img.shields.io/badge/Live%20Demo-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📌 Project Four</h3>
-      <p>A short description of what this project does and the problem it solves.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      </p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_FOUR_REPO"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github" alt="Repo" /></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+🔹 Project One
+A short description of what this project does and the problem it solves.
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
+![Repo](https://img.shields.io/badge/Code-0D1117?style=flat-square&logo=github&logoColor=white)
+![Demo](https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white)
+</td>
+<td width="50%" valign="top">
+🔹 Project Two
+A short description of what this project does and the problem it solves.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+![Repo](https://img.shields.io/badge/Code-0D1117?style=flat-square&logo=github&logoColor=white)
+![Demo](https://img.shields.io/badge/Live%20Demo-F472B6?style=flat-square&logo=vercel&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+🔹 Project Three
+A short description of what this project does and the problem it solves.
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+![Repo](https://img.shields.io/badge/Code-0D1117?style=flat-square&logo=github&logoColor=white)
+![Demo](https://img.shields.io/badge/Live%20Demo-22D3EE?style=flat-square&logo=vercel&logoColor=black)
+</td>
+<td width="50%" valign="top">
+🔹 Project Four
+A short description of what this project does and the problem it solves.
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+![Repo](https://img.shields.io/badge/Code-0D1117?style=flat-square&logo=github&logoColor=white)
+</td>
+</tr>
 </table>
-<br/>
-<!-- ================= SOCIAL CONNECTIONS ================= -->
-🌐 Let's Connect
+✦  Let's Connect
 <div align="center">
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="https://www.instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</div>
-<br/>
-<!-- ================= FOOTER ================= -->
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&duration=4000&pause=1500&color=EC4899&center=true&vCenter=true&width=700&lines=%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22+%E2%80%94+John+Johnson;%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it%27s+bad.%22+%E2%80%94+Cory+House" alt="Quote" />
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=gradient&customColorList=12,20,24&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=ffffff&fontAlignY=65&animation=twinkling" width="100%" alt="Footer banner" />
+<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=720&lines=%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22+%E2%80%94+John+Johnson;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22+%E2%80%94+Kent+Beck" alt="Quote" />
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
 </div>
