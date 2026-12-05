@@ -1,20 +1,20 @@
 <div align="center">
 <img src="./assets/banner.svg" width="100%" alt="Parameshwaran Sivaji" />
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Parameshwaransivaji">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&height=50&lines=Hello+World!+%F0%9F%91%8B+I'm+Parameshwaran;Crafting+clean+web+experiences;Turning+code+into+growth+%F0%9F%9A%80;Open+to+internships+%26+opportunities" alt="Typing animation" />
 </a>
 <br/>
 <img src="https://img.shields.io/badge/B.Tech-Information%20Technology-8B5CF6?style=flat-square&labelColor=0D1117&logo=googlescholar&logoColor=white" alt="Degree" />
-<img src="https://img.shields.io/badge/MVIT-2023%20--%202027-22D3EE?style=flat-square&labelColor=0D1117&logo=academia&logoColor=white" alt="College" />
-<img src="https://img.shields.io/badge/YOUR_LOCATION-F472B6?style=flat-square&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Manakula Vinayagar Institute Of Technology-2023%20--%202027-22D3EE?style=flat-square&labelColor=0D1117&logo=academia&logoColor=white" alt="College" />
+<img src="https://img.shields.io/badge/Vilupuram-F472B6?style=flat-square&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location" />
 <img src="https://img.shields.io/badge/Open%20to-Work-22C55E?style=flat-square&labelColor=0D1117&logo=handshake&logoColor=white" alt="Open to work" />
 <br/>
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Views&color=8B5CF6&style=flat-square&labelColor=0D1117" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Parameshwaransivaji&label=Views&color=8B5CF6&style=flat-square&labelColor=0D1117" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&labelColor=0D1117&color=22D3EE&logo=github&logoColor=white" alt="Followers" />
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/YOUR_BEST_REPO?style=flat-square&labelColor=0D1117&color=F472B6&logo=github&logoColor=white" alt="Stars" />
+<img src="https://img.shields.io/github/stars/Parameshwaransivaji/YOUR_BEST_REPO?style=flat-square&labelColor=0D1117&color=F472B6&logo=github&logoColor=white" alt="Stars" />
 <br/><br/>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/parameshwaran-sivaji/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:parameshwaransivaji75@gmail.com.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </div>
 <br/>
