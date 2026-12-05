@@ -23,25 +23,89 @@
 <table>
 <tr>
 <td width="58%" valign="top">
-```ts
-const parameshwaran = {
-  role: "B.Tech IT Student",
-  college: "Manakula Vinayagar Institute of Technology",
-  batch: "2023 - 2027",
-  interests: ["Full Stack Development", "Databases", "Networking Engneering", "Digital Growth", "Artificial Intelligence"],
-  currentlyLearning: ["React", "Content Writing", "Data Structures"],
-  goal: "Blend tech + marketing to build products people love",
-  tech stacks : "Java", "React.js" , "node.js" , "Mongo DB" , "Firebase" , "Networking" 
-  openTo: ["Internships", "Entry-level roles", "Collaborations"],
-  funFact: "I debug code and campaigns with the same curiosity",
-};
-```
+# 👋 Hi, I'm Parameshwaran!
+
+### 💻 B.Tech IT Student | Full Stack Developer | Tech & Marketing Enthusiast
+
+I'm a passionate Information Technology student at **Manakula Vinayagar Institute of Technology**, interested in building impactful digital products by combining technology, creativity, and marketing.
+
+- 🎓 **Education:** B.Tech Information Technology (2023–2027)
+- 🏫 **College:** Manakula Vinayagar Institute of Technology
+- 🌱 **Currently Learning:** React.js, Data Structures & Algorithms, Content Writing
+- 🎯 **Goal:** Blend technology and marketing to build products people love.
+- 💡 **Fun Fact:** I debug code and marketing campaigns with the same curiosity!
+
+---
+
+## 🚀 Areas of Interest
+
+- 🌐 Full Stack Development
+- 🗄️ Database Management
+- 🌐 Networking Engineering
+- 📈 Digital Growth & Marketing
+- 🤖 Artificial Intelligence
+
+## 🛠️ Tech Stack & Tools
+
+**Programming Languages**
+- Java
+- JavaScript
+
+**Frontend Development**
+- React.js
+
+**Backend Development**
+- Node.js
+
+**Databases**
+- MongoDB
+- Firebase
+
+**Other Interests**
+- Computer Networking
+
+---
+
+## 📚 Currently Exploring
+
+- ⚛️ Building dynamic applications with React.js
+- 🧠 Strengthening Data Structures & Algorithms
+- ✍️ Improving Content Writing skills
+- 🚀 Exploring the intersection of Technology & Digital Marketing
+
+---
+
+## 🤝 Let's Connect & Collaborate!
+
+I'm open to:
+- 💼 Internship Opportunities
+- 🚀 Entry-Level Opportunities
+- 🤝 Open-Source Contributions & Collaborations
+- 💡 Innovative Project Ideas
+
+---
+
+### 💬 My Philosophy
+
+*"Technology builds possibilities. Creativity gives them purpose."*
+
+Thanks for visiting my profile! Feel free to explore my repositories. ⭐
 </td>
 <td width="42%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="90" alt="GitHub" />
 <br/><br/>
 💡 What I'm about
-Curious mind, and a growth mindset. I like building things that look good and perform well.Driven by continuous learning, I like taking rough concepts from scratch, testing ideas through build-and-break cycles, and shipping clean, reliable code. Whether working solo or in a team, I focus on clear structure, practical execution, and improving something new with every project I take on.
+## 💡 About Me
+
+I'm a technology enthusiast, curious problem-solver, and aspiring full-stack developer driven by a passion for turning ideas into meaningful digital experiences. With a growth mindset and a strong interest in emerging technologies, I enjoy exploring how software, creativity, and digital strategy come together to solve real-world problems.
+
+I believe great products are built through curiosity, experimentation, and continuous improvement. From transforming rough concepts into functional applications to exploring new technologies, experimenting with different approaches, and refining every detail, I enjoy the entire journey of building something from the ground up. My interests span Full Stack Development, Database Management, Computer Networking, Artificial Intelligence, and Digital Growth.
+
+Currently pursuing my B.Tech in Information Technology (2023–2027), I'm continuously strengthening my technical foundation while exploring React.js, Data Structures, and Content Writing. I aim to develop solutions that are not only technically sound but also intuitive, scalable, user-friendly, and impactful.
+
+Whether working independently or collaborating with a team, I value clean code, structured thinking, creative problem-solving, and practical execution. I'm always eager to learn, take on new challenges, exchange ideas, and turn innovative concepts into reality.
+
+**My vision is simple: Blend technology, creativity, and marketing to build products that don't just work well but create meaningful experiences and lasting impact.** 🚀
 </td>
 </tr>
 </table>
@@ -113,9 +177,9 @@ A short description of what this project does and the problem it solves.
 </table>
 ✦  Let's Connect
 <div align="center">
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/parameshwaran-sivaji/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:parameshwaransivaji75@gmail.com.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="https://www.instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
