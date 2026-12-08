@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/B.Tech-Information%20Technology-8B5CF6?style=flat-square&labelColor=0D1117&logo=googlescholar&logoColor=white" alt="Degree" />
 <img src="https://img.shields.io/badge/MVIT-2023%20--%202027-22D3EE?style=flat-square&labelColor=0D1117&logo=academia&logoColor=white" alt="College" />
-<img src="https://img.shields.io/badge/Villupuram-F472B6?style=flat-square&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Puducherry-F472B6?style=flat-square&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location" />
 <img src="https://img.shields.io/badge/Open%20to-Work-22C55E?style=flat-square&labelColor=0D1117&logo=handshake&logoColor=white" alt="Open to work" />
 
 <br/>
